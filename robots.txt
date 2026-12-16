@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xil0005.github.io/sitemap.xml
